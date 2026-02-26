@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Educational](https://img.shields.io/badge/purpose-education-orange.svg)](README.md)
 
-A command-line utility for educational Wi-Fi network analysis and security testing. This tool demonstrates wireless network concepts and should **only** be used on networks you own or have explicit permission to test.
+A command line utility for educational Wi-Fi network analysis and security testing. This tool demonstrates wireless network concepts and should **only** be used on networks you own or have explicit permission to test.
 
 ## ⚠️ Legal Disclaimer
 
