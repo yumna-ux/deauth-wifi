@@ -12,7 +12,7 @@ This tool is for **educational purposes only**. Unauthorized use against network
 
 ## 🔧 Prerequisites
 
-- Linux operating system (Ubuntu/Debian/Kali recommended)
+- Linux operating system (Ubuntu/Debian/Kali any of them are recommended)
 - Python 3.6+
 - Wireless adapter with monitor mode support
 - Aircrack-ng suite
